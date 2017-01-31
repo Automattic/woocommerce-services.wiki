@@ -1,4 +1,4 @@
-# Understanding USPS Retail and Commercial Rates
+# Retail and Commercial Rates
 
 USPS offers two shipping rates: Retail and Commercial.
 
