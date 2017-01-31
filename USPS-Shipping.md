@@ -10,4 +10,4 @@ Retail rates are the standard rates that USPS charges for shipping. This is what
 
 It is possible to get discounted rates on your shipping labels. If you have access to discounted, you can pass those savings on to your customers by charging them the discounted shipping rates.
 
-If you use our WooCommerce Service to purchase and print shipping labels, you will be getting this discounted commercial rate.
+If you purchase and print shipping labels using WooCommerce Services, you will be getting this discounted commercial rate.
